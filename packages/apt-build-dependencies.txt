@@ -1,0 +1,13 @@
+# Outils de compilation
+build-essential
+cmake
+extra-cmake-modules
+
+# Développement Qt 6
+qt6-base-dev
+qt6-declarative-dev
+
+# Développement KDE Frameworks 6
+libkf6windowsystem-dev
+dpkg-dev
+python3
