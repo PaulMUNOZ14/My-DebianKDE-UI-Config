@@ -1,0 +1,31 @@
+# Git
+*.orig
+*.rej
+
+# Compilation
+build/
+dist/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.so
+*.o
+*.a
+
+# Sauvegardes et fichiers temporaires
+backups/
+*.bak
+*.bak-*
+*.tmp
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
