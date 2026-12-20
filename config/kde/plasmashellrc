@@ -1,0 +1,14 @@
+[PlasmaViews][Panel 389]
+floating=0
+
+[PlasmaViews][Panel 389][Defaults]
+thickness=30
+
+[PlasmaViews][Panel 432]
+floating=1
+panelLengthMode=1
+panelOpacity=2
+panelVisibility=2
+
+[PlasmaViews][Panel 432][Defaults]
+thickness=84
