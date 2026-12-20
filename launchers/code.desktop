@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Visual Studio Code
+Comment=Code Editing. Redefined.
+GenericName=Code Editor
+Exec=code --no-sandbox %F
+Icon=visual-studio-code
+Terminal=false
+StartupNotify=true
+Categories=Development;IDE;
+StartupWMClass=Code

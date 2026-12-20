@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Corbeille
+Comment=Ouvrir la corbeille
+Exec=dolphin trash:/
+Icon=user-trash
+Terminal=false
+StartupNotify=false
+Categories=System;FileManager;
