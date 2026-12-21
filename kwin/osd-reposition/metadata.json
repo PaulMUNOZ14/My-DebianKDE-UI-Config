@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "igatorr19@gmail.com",
+                "Name": "Daniil Aleksashin"
+            }
+        ],
+        "Category": "Window Management",
+        "Description": "Moves on-screen display popups (volume, brightness, etc.) to a screen position you choose",
+        "EnabledByDefault": false,
+        "Icon": "preferences-desktop-display",
+        "Id": "osd-reposition",
+        "License": "GPL-2.0-only",
+        "Name": "OSD Reposition",
+        "Version": "1.1",
+        "Website": "https://github.com/MrSnowball-dev/kwin-osd-reposition"
+    },
+    "X-Plasma-API": "declarativescript",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted"
+}

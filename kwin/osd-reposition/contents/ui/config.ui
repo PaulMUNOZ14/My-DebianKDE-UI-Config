@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OsdRepositionConfigForm</class>
+ <widget class="QWidget" name="OsdRepositionConfigForm">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>460</width><height>140</height></rect>
+  </property>
+  <layout class="QVBoxLayout" name="vbox_root">
+   <property name="spacing"><number>12</number></property>
+
+   <item>
+    <layout class="QHBoxLayout" name="hbox_x">
+     <property name="spacing"><number>8</number></property>
+     <item>
+      <widget class="QLabel" name="label_x">
+       <property name="text"><string>X (left→right):</string></property>
+       <property name="minimumWidth"><number>110</number></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="label_x0"><property name="text"><string>0</string></property></widget>
+     </item>
+     <item>
+      <widget class="QSlider" name="kcfg_OsdX">
+       <property name="minimum"><number>0</number></property>
+       <property name="maximum"><number>100</number></property>
+       <property name="orientation"><enum>Qt::Horizontal</enum></property>
+       <property name="tickPosition"><enum>QSlider::TicksBelow</enum></property>
+       <property name="tickInterval"><number>25</number></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="label_x100"><property name="text"><string>100</string></property></widget>
+     </item>
+     <item>
+      <widget class="QSpinBox" name="spin_x">
+       <property name="suffix"><string>%</string></property>
+       <property name="minimum"><number>0</number></property>
+       <property name="maximum"><number>100</number></property>
+       <property name="minimumWidth"><number>80</number></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+
+   <item>
+    <layout class="QHBoxLayout" name="hbox_y">
+     <property name="spacing"><number>8</number></property>
+     <item>
+      <widget class="QLabel" name="label_y">
+       <property name="text"><string>Y (top→bottom):</string></property>
+       <property name="minimumWidth"><number>110</number></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="label_y0"><property name="text"><string>0</string></property></widget>
+     </item>
+     <item>
+      <widget class="QSlider" name="kcfg_OsdY">
+       <property name="minimum"><number>0</number></property>
+       <property name="maximum"><number>100</number></property>
+       <property name="orientation"><enum>Qt::Horizontal</enum></property>
+       <property name="tickPosition"><enum>QSlider::TicksBelow</enum></property>
+       <property name="tickInterval"><number>25</number></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="label_y100"><property name="text"><string>100</string></property></widget>
+     </item>
+     <item>
+      <widget class="QSpinBox" name="spin_y">
+       <property name="suffix"><string>%</string></property>
+       <property name="minimum"><number>0</number></property>
+       <property name="maximum"><number>100</number></property>
+       <property name="minimumWidth"><number>80</number></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+
+   <item>
+    <spacer name="vspacer">
+     <property name="orientation"><enum>Qt::Vertical</enum></property>
+     <property name="sizeHint" stdset="0"><size><width>0</width><height>0</height></size></property>
+    </spacer>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>kcfg_OsdX</sender><signal>valueChanged(int)</signal>
+   <receiver>spin_x</receiver><slot>setValue(int)</slot>
+  </connection>
+  <connection>
+   <sender>spin_x</sender><signal>valueChanged(int)</signal>
+   <receiver>kcfg_OsdX</receiver><slot>setValue(int)</slot>
+  </connection>
+  <connection>
+   <sender>kcfg_OsdY</sender><signal>valueChanged(int)</signal>
+   <receiver>spin_y</receiver><slot>setValue(int)</slot>
+  </connection>
+  <connection>
+   <sender>spin_y</sender><signal>valueChanged(int)</signal>
+   <receiver>kcfg_OsdY</receiver><slot>setValue(int)</slot>
+  </connection>
+ </connections>
+</ui>
