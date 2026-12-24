@@ -43,7 +43,6 @@ Pour simuler l'installation sans modifier le système :
 - Debian 13
 - KDE Plasma 6
 - Session Wayland
-- Configuration actuellement validée sur un seul écran
 
 ## Crédits
 
