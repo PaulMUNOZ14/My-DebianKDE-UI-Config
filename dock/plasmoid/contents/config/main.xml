@@ -8,6 +8,10 @@
   <group name="General">
     <entry name="showOnlyCurrentScreen" type="Bool">
       <label>Whether to show only window tasks that are on the same screen as the widget.</label>
+      <default>true</default>
+    </entry>
+    <entry name="debugLogging" type="Bool">
+      <label>Enable verbose diagnostic logging of dock task zones (debugging only).</label>
       <default>false</default>
     </entry>
     <entry name="showOnlyCurrentDesktop" type="Bool">
@@ -120,7 +124,7 @@
             <choice name="ToggleGrouping"/>
             <choice name="BringToCurrentDesktop"/>
       </choices>
-      <default>2</default>
+      <default>4</default>
     </entry>
     <entry name="indicateAudioStreams" type="Bool">
       <label>Whether to indicate applications that are playing audio.</label>

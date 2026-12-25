@@ -19,6 +19,7 @@ DropArea {
     property Item hoveredItem
     property bool isGroupDialog: false
     property bool moved: false
+    property bool debugLogging: false
 
     property alias handleWheelEvents: wheelHandler.handleWheelEvents
 
@@ -187,7 +188,9 @@ DropArea {
                         delta *= stream.volume / loudest;
                     }
                     const volume = stream.volume + delta;
-                    console.log(volume, Math.max(pulseAudio.item.minimalVolume, Math.min(volume, pulseAudio.item.normalVolume)));
+                    if (debugLogging) {
+                        console.log(volume, Math.max(pulseAudio.item.minimalVolume, Math.min(volume, pulseAudio.item.normalVolume)));
+                    }
                     stream.model.Volume = Math.max(pulseAudio.item.minimalVolume, Math.min(volume, pulseAudio.item.normalVolume));
                     stream.model.Muted = volume === 0
                 })

@@ -36,6 +36,7 @@ KCMUtils.SimpleKCM {
     property alias cfg_showOnlyCurrentDesktop: showOnlyCurrentDesktop.checked
     property alias cfg_showOnlyCurrentActivity: showOnlyCurrentActivity.checked
     property alias cfg_showOnlyMinimized: showOnlyMinimized.checked
+    property alias cfg_debugLogging: debugLogging.checked
     property alias cfg_minimizeActiveTaskOnClick: minimizeActive.checked
     property alias cfg_unhideOnAttention: unhideOnAttention.checked
     property alias cfg_reverseMode: reverseMode.checked
@@ -276,6 +277,20 @@ KCMUtils.SimpleKCM {
                 }
             }
             QQC2.ButtonGroup.group: reverseModeRadioButtonGroup
+        }
+
+        // ==========================================
+        // 5. DIAGNOSTICS
+        // ==========================================
+        Item {
+            Kirigami.FormData.isSection: true
+            Kirigami.FormData.label: i18nc("@title:group", "Diagnostics")
+        }
+
+        QQC2.CheckBox {
+            id: debugLogging
+            Kirigami.FormData.label: i18nc("@label for checkbox", "Diagnostics:")
+            text: i18nc("@option:check", "Enable verbose dock logging (debugging)")
         }
 
         // Hidden controls to maintain compatibility with Plasmoid configuration bindings

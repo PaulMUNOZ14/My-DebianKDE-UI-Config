@@ -1,55 +1,63 @@
 # My Debian KDE UI Config
 
-Configuration personnalisée de Debian 13 KDE Plasma 6, inspirée de macOS Sonoma et de Windows, avec un dock Liquid Glass.
+Configuration automatisée de Debian 13 KDE Plasma 6 avec un dock inspiré de macOS.
 
 ## Fonctionnalités
 
-- Dock macOS avec effet Liquid Glass et grossissement des icônes
-- Panneau supérieur personnalisé
-- Thème Plasma WhiteSur Liquid Dark
-- Décorations de fenêtres WhiteSur
-- Repositionnement des notifications OSD
-- Polices Inter et JetBrains Mono
-- Configuration personnalisée de Dolphin et des raccourcis KDE
-- Sauvegarde de la configuration du bureau
-
-## Structure du projet
-
-| Dossier | Contenu |
-|---|---|
-| `config/` | Configuration de KDE et de Plasma |
-| `dock/` | Sources du dock et plugin Liquid Glass |
-| `kwin/` | Scripts KWin |
-| `launchers/` | Lanceurs personnalisés |
-| `themes/` | Thèmes Plasma et décorations |
-| `packages/` | Dépendances Debian |
-| `scripts/` | Scripts de sauvegarde et de préparation |
-| `licenses/` | Licences et crédits des projets tiers |
+- Dock personnalisé avec effet Liquid Glass.
+- Grossissement des icônes au survol.
+- Applications ouvertes visibles sur tous les écrans.
+- Panneau supérieur et widgets personnalisés.
+- Thèmes, icônes et polices KDE.
+- Sauvegarde et restauration de la configuration.
 
 ## Installation
 
-L'installation automatique complète est actuellement en développement.
+Cloner le dépôt :
 
-Pour vérifier la compatibilité du système :
+```bash
+git clone git@github.com:PaulMUNOZ14/My-DebianKDE-UI-Config.git
+cd My-DebianKDE-UI-Config
+```
 
-    bash install.sh --check
+Vérifier les prérequis :
 
-Pour simuler l'installation sans modifier le système :
+```bash
+bash install.sh --check
+```
 
-    bash install.sh --dry-run
+Simuler l'installation :
 
-## Compatibilité
+```bash
+bash install.sh --dry-run
+```
 
-- Debian 13
+Fermer la session graphique KDE, puis exécuter depuis un terminal TTY ou SSH :
+
+```bash
+bash install.sh --install
+```
+
+Une sauvegarde est créée automatiquement avant toute modification.
+
+## Restauration
+
+Afficher les sauvegardes :
+
+```bash
+bash scripts/uninstall.sh --list
+```
+
+Fermer la session graphique KDE, puis restaurer la sauvegarde depuis un TTY ou SSH :
+
+```bash
+bash scripts/uninstall.sh --apply
+```
+
+## Configuration validée
+
+- Debian 13 Trixie
 - KDE Plasma 6
 - Session Wayland
-
-## Crédits
-
-Ce projet utilise et adapte notamment :
-
-- [macOS Dock](https://github.com/mattanis/macosdock)
-- [WhiteSur KDE](https://github.com/vinceliuice/WhiteSur-kde)
-- [WhiteSur Liquid](https://github.com/TaqsBlaze/WhiteSur-kde)
-
-Les licences et crédits détaillés sont disponibles dans `licenses/`.
+- Dock multi-écrans
+- Blast radius : 4

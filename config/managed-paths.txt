@@ -1,0 +1,22 @@
+# Source unique des chemins gérés par My-DebianKDE-UI-Config.
+# Les chemins sont relatifs à HOME.
+# @MULTIARCH@ est remplacé par la valeur de dpkg-architecture -qDEB_HOST_MULTIARCH.
+# Une ligne commençant par # est un commentaire.
+.config/kdeglobals
+.config/kglobalshortcutsrc
+.config/kscreenlockerrc
+.config/kwinrc
+.config/plasma-org.kde.plasma.desktop-appletsrc
+.config/plasmarc
+.config/plasmashellrc
+.config/plasma-workspace/env/macosdock-qml-path.sh
+.config/kcminputrc
+# Ancien réglage QML_XHR_ALLOW_FILE_READ, nettoyé s'il correspond exactement.
+.config/environment.d/99-kwin-qml.conf
+.local/lib/@MULTIARCH@/qt6/qml/com/github/mattanis/macosdock/blur
+.local/share/plasma/plasmoids/com.github.mattanis.macosdock
+.local/share/plasma/desktoptheme/WhiteSurLiquid-dark
+.local/share/aurorae/themes/WhiteSur-Sharp-dark
+.local/share/kwin/scripts/osd-reposition
+.local/share/applications/dock-trash.desktop
+.local/share/icons/hicolor/256x256/apps/com.github.mattanis.macosdock.png

@@ -73,6 +73,7 @@ PlasmoidItem {
 
     readonly property bool shouldShrinkToZero: tasksModel.count === 0
     readonly property bool iconsOnly: true
+    readonly property bool debugLogging: Plasmoid.configuration.debugLogging === true
 
     property Task toolTipOpenedByClick
     property Task toolTipAreaItem
@@ -290,6 +291,9 @@ PlasmoidItem {
     property bool taskZoneRefreshPending: false
 
     function logSystemTaskState(stage: string): void {
+        if (!tasks.debugLogging) {
+            return;
+        }
         console.log("===== SYSTEM TASK STATE:", stage, "=====");
 
         for (let i = 0; i < taskRepeater.count; ++i) {
@@ -351,7 +355,9 @@ PlasmoidItem {
         }
 
         function onRowsMoved(parent, first, last, destination, row): void {
-            console.log("DOCK ROWS MOVED:", first, last, "destination row =", row)
+            if (tasks.debugLogging) {
+                console.log("DOCK ROWS MOVED:", first, last, "destination row =", row)
+            }
             tasks.refreshTaskZones()
         }
 
@@ -376,12 +382,15 @@ readonly property int leftDividerCount:
             && (regularPinnedCount > 0 || unpinnedCount > 0 || showDockMediaPlayer))
             ? 1 : 0
 
-    // DOCK_ZONE_DIAGNOSTIC
+    // DOCK_ZONE_DIAGNOSTIC (désactivé par défaut, activable dans les options)
     Timer {
         interval: 500
-        running: true
+        running: tasks.debugLogging
         repeat: true
         onTriggered: {
+            if (!tasks.debugLogging) {
+                return;
+            }
             console.log("DOCK COUNTS:",
                 "model =", tasksModel.count,
                 "repeater =", taskRepeater.count,
@@ -1088,6 +1097,7 @@ readonly property int leftDividerCount:
 
             anchors.fill: parent
 
+            debugLogging: tasks.debugLogging
             target: taskList
 
             onUrlsDropped: urls => {

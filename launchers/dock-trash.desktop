@@ -3,6 +3,7 @@ Type=Application
 Name=Corbeille
 Comment=Ouvrir la corbeille
 Exec=dolphin trash:/
+TryExec=dolphin
 Icon=user-trash
 Terminal=false
 StartupNotify=false

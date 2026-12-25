@@ -34,15 +34,6 @@ plugin=org.kde.plasma.appmenu
 immutability=1
 plugin=org.kde.plasma.panelspacer
 
-[Containments][389][Applets][397]
-immutability=1
-plugin=org.kde.plasma.battery
-
-[Containments][389][Applets][397][Configuration]
-PreloadWeight=65
-popupHeight=180
-popupWidth=360
-
 [Containments][389][Applets][399]
 immutability=1
 plugin=org.kde.plasma.systemmonitor.memory
@@ -113,7 +104,7 @@ DialogHeight=540
 DialogWidth=720
 
 [Containments][389][General]
-AppletOrder=390;391;394;399;400;397;403;430
+AppletOrder=390;391;394;399;400;403;430
 
 [Containments][404]
 activityId=
@@ -129,10 +120,6 @@ wallpaperplugin=org.kde.image
 [Containments][404][Applets][405]
 immutability=1
 plugin=org.kde.plasma.keyboardindicator
-
-[Containments][404][Applets][406]
-immutability=1
-plugin=org.kde.plasma.printmanager
 
 [Containments][404][Applets][407]
 immutability=1
@@ -160,20 +147,12 @@ PreloadWeight=60
 [Containments][404][Applets][411][Configuration][General]
 migrated=true
 
-[Containments][404][Applets][412]
-immutability=1
-plugin=org.kde.plasma.vault
-
 [Containments][404][Applets][413]
 immutability=1
 plugin=org.kde.plasma.clipboard
 
 [Containments][404][Applets][413][Configuration]
 PreloadWeight=100
-
-[Containments][404][Applets][414]
-immutability=1
-plugin=org.kde.kdeconnect
 
 [Containments][404][Applets][415]
 immutability=1
@@ -215,8 +194,8 @@ plugin=org.kde.plasma.mediacontroller
 PreloadWeight=0
 
 [Containments][404][General]
-extraItems=org.kde.plasma.keyboardindicator,org.kde.plasma.printmanager,org.kde.plasma.networkmanagement,org.kde.plasma.brightness,org.kde.plasma.battery,org.kde.plasma.bluetooth,org.kde.plasma.cameraindicator,org.kde.kscreen,org.kde.plasma.keyboardlayout,org.kde.plasma.devicenotifier,org.kde.plasma.volume,org.kde.kupapplet,org.kde.plasma.vault,org.kde.plasma.mediacontroller,org.kde.plasma.clipboard,org.kde.kdeconnect,org.kde.plasma.manage-inputmethod,org.kde.plasma.notifications
-knownItems=org.kde.plasma.keyboardindicator,org.kde.plasma.printmanager,org.kde.plasma.networkmanagement,org.kde.plasma.brightness,org.kde.plasma.battery,org.kde.plasma.bluetooth,org.kde.plasma.cameraindicator,org.kde.kscreen,org.kde.plasma.keyboardlayout,org.kde.plasma.devicenotifier,org.kde.plasma.volume,org.kde.kupapplet,org.kde.plasma.vault,org.kde.plasma.mediacontroller,org.kde.plasma.clipboard,org.kde.kdeconnect,org.kde.plasma.manage-inputmethod,org.kde.plasma.notifications
+extraItems=org.kde.plasma.keyboardindicator,org.kde.plasma.networkmanagement,org.kde.plasma.brightness,org.kde.plasma.battery,org.kde.plasma.bluetooth,org.kde.plasma.cameraindicator,org.kde.kscreen,org.kde.plasma.keyboardlayout,org.kde.plasma.devicenotifier,org.kde.plasma.volume,org.kde.kupapplet,org.kde.plasma.mediacontroller,org.kde.plasma.clipboard,org.kde.plasma.manage-inputmethod,org.kde.plasma.notifications
+knownItems=org.kde.plasma.keyboardindicator,org.kde.plasma.networkmanagement,org.kde.plasma.brightness,org.kde.plasma.battery,org.kde.plasma.bluetooth,org.kde.plasma.cameraindicator,org.kde.kscreen,org.kde.plasma.keyboardlayout,org.kde.plasma.devicenotifier,org.kde.plasma.volume,org.kde.kupapplet,org.kde.plasma.mediacontroller,org.kde.plasma.clipboard,org.kde.plasma.manage-inputmethod,org.kde.plasma.notifications
 
 [Containments][432]
 activityId=
@@ -241,6 +220,8 @@ containerBackgroundType=LiquidGlass
 hoverElevation=6
 launchers=applications:org.kde.dolphin.desktop,applications:dock-trash.desktop
 wheelEnabled=AllTask
+zoomBlastRadius=4
+showOnlyCurrentScreen=false
 
 [Containments][432][General]
 AppletOrder=433

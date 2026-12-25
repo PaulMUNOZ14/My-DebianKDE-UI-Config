@@ -46,6 +46,19 @@ et sa licence n'ont pas été établies.
 Le plasmoid du dépôt contient des modifications locales.
 Celles-ci sont documentées séparément.
 
+## OSD Reposition (script KWin)
+
+- Projet d'origine : https://github.com/MrSnowball-dev/kwin-osd-reposition
+- Auteur : Daniil Aleksashin
+- Version déclarée : 1.1
+- Licence déclarée : GPL-2.0-only
+- Texte de licence : kwin/osd-reposition/LICENSE
+- Métadonnées : kwin/osd-reposition/metadata.json
+
+Le script local `kwin/osd-reposition/contents/ui/main.qml` est une version
+adaptée pour lire sa position via `KWin.readConfig()`, sans XHR ni fichier
+d'environnement QML. Les modifications locales sont documentées dans le dépôt.
+
 ## Autres composants
 
 Tout composant tiers supplémentaire devra être documenté

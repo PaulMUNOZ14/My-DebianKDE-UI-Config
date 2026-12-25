@@ -40,6 +40,12 @@ A native widget for KDE Plasma 6 that brings a smooth, responsive macOS dock-lik
 
 ## Installation
 
+> [!WARNING]
+> Dans ce dépôt, l'installation officielle est gérée par `install.sh` à la
+> racine (installation utilisateur dans `~/.local`, hors session Plasma/KWin).
+> Le script amont `dock/plasmoid/install.sh` est désactivé : il utilisait
+> `sudo`, installait dans `/usr` et redémarrait Plasma.
+
 ### Option 1: Install from KDE Store or Direct Clone (Recommended — No Compilation)
 
 The easiest way to get macOS Dock is directly through Plasma's built-in widget installer:

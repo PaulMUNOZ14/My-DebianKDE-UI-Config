@@ -27,10 +27,7 @@ plasma-widgets-addons
 powerdevil-data
 plasma-nm
 plasma-pa
-plasma-vault
-kdeconnect
 kscreen
-print-manager
 
 # Polices du bureau
 fonts-inter
