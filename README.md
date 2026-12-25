@@ -60,4 +60,3 @@ bash scripts/uninstall.sh --apply
 - KDE Plasma 6
 - Session Wayland
 - Dock multi-écrans
-- Blast radius : 4
